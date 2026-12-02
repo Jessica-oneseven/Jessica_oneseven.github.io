@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+<style>
+body{margin:0;font-family:Arial;background:#f3f5fa;color:#263248}
+header{background:#243b64;color:white;text-align:center;padding:55px 20px}
+nav a{color:white;margin:12px;text-decoration:none}
+main{max-width:850px;margin:35px auto;padding:0 20px}
+section{background:white;padding:25px;margin-bottom:20px;border-radius:12px}
+h2{color:#31558b}
+button{background:#31558b;color:white;padding:12px 20px;border:0;border-radius:6px;cursor:pointer}
+footer{text-align:center;padding:25px;color:#666}
+</style>
+</head>
+<body>
+<header>
+<h1>Welcome to My Website</h1>
+<p>My Personal Learning Space</p>
+<nav>
+<a href="#about">About</a>
+<a href="#interests">Interests</a>
+<a href="#projects">Projects</a>
+</nav>
+</header>
+<main>
+<section id="about">
+<h2>About Me</h2>
+<p>Hello! I am a university student interested in computing and technology.</p>
+</section>
+<section id="interests">
+<h2>My Learning Interests</h2>
+<p>I am interested in programming, computer networks, distributed computing and data processing.</p>
+</section>
+<section id="projects">
+<h2>My Coursework Projects</h2>
+<p>This website demonstrates basic HTML, CSS and JavaScript development.</p>
+<button onclick="showMessage()">Click Me</button>
+<p id="message"></p>
+</section>
+</main>
+<footer>
+<p>My Personal Website | 2026</p>
+</footer>
+<script>
+function showMessage(){
+document.getElementById("message").textContent="Thank you for visiting my website!";
+}
+</script>
+</body>
+</html>
