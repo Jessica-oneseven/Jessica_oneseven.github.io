@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jessica-oneseven’s academic homepage, with interests in programming, computer networks, distributed computing, and data processing.">
+  <meta name="description" content="Jessica-oneseven’s academic homepage. Third-year Data Science and Big Data Technology undergraduate at Xi’an Jiaotong-Liverpool University.">
   <meta name="theme-color" content="#fcfcfa">
   <title>Jessica-oneseven | Academic Homepage</title>
   <style>
@@ -144,6 +144,10 @@
       border-top: 1px solid var(--rule);
     }
 
+    .site-demo { margin-top: 1.5rem; }
+    .site-demo summary { width: fit-content; color: var(--link); cursor: pointer; }
+    .site-demo summary:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+
     .demo-button {
       min-height: 2.75rem;
       margin-top: .85rem;
@@ -190,26 +194,38 @@
   <main id="main" class="page-width" tabindex="-1">
     <section id="about" class="intro" aria-labelledby="name">
       <h1 id="name">Jessica-oneseven</h1>
-      <p class="affiliation">University student</p>
-      <p class="bio">I’m a university student interested in computing and technology.</p>
+      <p class="affiliation">Third-year undergraduate &middot; Xi’an Jiaotong-Liverpool University</p>
+      <p class="bio">I study <a href="https://www.xjtlu.edu.cn/en/study/undergraduate/data-science-and-big-data-technology">Data Science and Big Data Technology</a>. My coursework has included relational database design, algorithm analysis, and object-oriented programming.</p>
     </section>
 
     <section id="interests" class="section" aria-labelledby="interests-title">
       <h2 id="interests-title">Research Interests</h2>
-      <p>My interests include programming, computer networks, distributed computing, and data processing.</p>
+      <p>I’m interested in data processing, computer networks, and distributed computing, particularly the data structures and systems that support them.</p>
     </section>
 
     <section id="projects" class="section" aria-labelledby="coursework-title">
       <h2 id="coursework-title">Selected Coursework</h2>
       <div>
-        <!-- Duplicate this article if you have another assignment to share. -->
         <article class="coursework">
-          <h3>Personal Website</h3>
-          <p class="course-meta">HTML, CSS, and JavaScript</p>
-          <p>I built this site as a coursework project. It uses in-page navigation and a short JavaScript demo that updates the page in response to a click.</p>
+          <h3>Assessment Agenda</h3>
+          <p class="course-meta">SOE206TC &middot; Database Development and Design &middot; PostgreSQL, Flask</p>
+          <p>I built a prototype that brings deadlines and submission states across modules into one agenda. I designed a relational schema for enrolments, assessments, and submissions, and added sorting by deadline, urgency, and credit-weighted assessment value.</p>
+        </article>
+        <article class="coursework">
+          <h3>Algorithms for Order Tracking and Delivery</h3>
+          <p class="course-meta">DTS103TC &middot; Data Structure and Algorithms &middot; Python</p>
+          <p>I implemented a heap and hash map to track pending orders, used dynamic programming to minimise penalties for missed deadlines, and applied Dijkstra’s algorithm to find the least-cost route through a weighted grid. The accompanying report traces sample executions and analyses time complexity.</p>
+        </article>
+        <article class="coursework">
+          <h3>Geometry and Object-Oriented Programming</h3>
+          <p class="course-meta">DTS102TC &middot; Programming with C++ &middot; Two assignments</p>
+          <p>I implemented and tested rectangle containment, overlap, and bounding-box calculations. I then extended a supplied C++ scaffold with an abstract polygon interface and concrete triangle and rectangle classes with their own area calculations.</p>
+        </article>
+        <details class="site-demo">
+          <summary>Homepage demo</summary>
           <button class="demo-button" id="demo-button" type="button">Try the demo</button>
           <p class="demo-message" id="message" role="status"></p>
-        </article>
+        </details>
       </div>
     </section>
 
