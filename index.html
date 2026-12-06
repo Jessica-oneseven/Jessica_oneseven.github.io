@@ -132,37 +132,12 @@
     .section h3 { font-size: 1.08rem; line-height: 1.45; }
     .section p { max-width: 64ch; }
 
-    .course-meta {
-      margin: .3rem 0 .65rem;
-      color: var(--muted);
-      font-size: .93rem;
-    }
-
     .coursework + .coursework {
       margin-top: 1.5rem;
       padding-top: 1.5rem;
       border-top: 1px solid var(--rule);
     }
 
-    .site-demo { margin-top: 1.5rem; }
-    .site-demo summary { width: fit-content; color: var(--link); cursor: pointer; }
-    .site-demo summary:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
-
-    .demo-button {
-      min-height: 2.75rem;
-      margin-top: .85rem;
-      padding: .45rem .75rem;
-      border: 1px solid var(--link);
-      border-radius: .35rem;
-      background: transparent;
-      color: var(--link);
-      font: inherit;
-      cursor: pointer;
-    }
-
-    .demo-button:hover { background: #edf3fa; }
-    .demo-button:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
-    .demo-message:not(:empty) { margin-top: .6rem; }
     .contact { align-items: center; }
 
     .site-footer {
@@ -204,34 +179,27 @@
     </section>
 
     <section id="projects" class="section" aria-labelledby="coursework-title">
-      <h2 id="coursework-title">Selected Coursework</h2>
+      <h2 id="coursework-title">Coursework</h2>
       <div>
         <article class="coursework">
           <h3>Assessment Agenda</h3>
-          <p class="course-meta">SOE206TC &middot; Database Development and Design &middot; PostgreSQL, Flask</p>
           <p>I built a prototype that brings deadlines and submission states across modules into one agenda. I designed a relational schema for enrolments, assessments, and submissions, and added sorting by deadline, urgency, and credit-weighted assessment value.</p>
         </article>
         <article class="coursework">
           <h3>Algorithms for Order Tracking and Delivery</h3>
-          <p class="course-meta">DTS103TC &middot; Data Structure and Algorithms &middot; Python</p>
           <p>I implemented a heap and hash map to track pending orders, used dynamic programming to minimise penalties for missed deadlines, and applied Dijkstra’s algorithm to find the least-cost route through a weighted grid. The accompanying report traces sample executions and analyses time complexity.</p>
         </article>
         <article class="coursework">
           <h3>Geometry and Object-Oriented Programming</h3>
-          <p class="course-meta">DTS102TC &middot; Programming with C++ &middot; Two assignments</p>
           <p>I implemented and tested rectangle containment, overlap, and bounding-box calculations. I then extended a supplied C++ scaffold with an abstract polygon interface and concrete triangle and rectangle classes with their own area calculations.</p>
         </article>
-        <details class="site-demo">
-          <summary>Homepage demo</summary>
-          <button class="demo-button" id="demo-button" type="button">Try the demo</button>
-          <p class="demo-message" id="message" role="status"></p>
-        </details>
       </div>
     </section>
 
     <section id="contact" class="section contact" aria-labelledby="contact-title">
       <h2 id="contact-title">Contact</h2>
       <div class="contact-links">
+        <a href="mailto:Shuting.Yu24@student.xjtlu.edu.cn">Shuting.Yu24@student.xjtlu.edu.cn</a>
         <a href="https://github.com/Jessica-oneseven">GitHub</a>
         <!-- Upload cv.pdf to this folder and uncomment the next line to show your CV. -->
         <!-- <a href="cv.pdf">CV (PDF)</a> -->
@@ -243,13 +211,5 @@
     <span>Jessica-oneseven</span>
     <a href="#top">Back to top</a>
   </footer>
-  <script>
-    const demoButton = document.getElementById("demo-button");
-    const demoMessage = document.getElementById("message");
-
-    demoButton.addEventListener("click", () => {
-      demoMessage.textContent = "Thank you for visiting my website!";
-    });
-  </script>
 </body>
 </html>
